@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 测试与临时产物
+_test_*.csv
+_test_*.md
+*.log
+_gh/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 打包产物（分发请走 Releases 或单独存放，避免与源码混在一起）
+*.zip
